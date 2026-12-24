@@ -1,0 +1,30 @@
+{
+ "rows": 40442,
+ "skipped": {
+  "circumbinary": 96,
+  "kepler_pipeline_table": 15864,
+  "companion_above_1_percent": 358
+ },
+ "checked": {
+  "kepler_third_law": 6045,
+  "scaled_axis": 2070,
+  "scaled_axis_kepler": 2884,
+  "scaled_axis_density": 1831,
+  "radius_ratio": 6914,
+  "radius_ratio_axis": 1765,
+  "star_density": 3702,
+  "planet_density": 2459
+ },
+ "contradictions": {
+  "kepler_third_law": 29,
+  "scaled_axis": 5,
+  "scaled_axis_kepler": 30,
+  "scaled_axis_density": 23,
+  "radius_ratio": 4,
+  "radius_ratio_axis": 4,
+  "star_density": 90,
+  "planet_density": 0
+ },
+ "certificates": 185,
+ "papers": 39
+}

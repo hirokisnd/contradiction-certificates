@@ -1,4 +1,13 @@
-# Contradiction certificates for solar-cell data
+# Contradiction certificates
+
+Machine-checked proofs that values reported together in scientific databases cannot all be right.
+
+| Data | Certificates | |
+|---|---|---|
+| Perovskite solar cells | 2,322 | below |
+| Exoplanets (NASA Exoplanet Archive) | 185 | [exoplanets/](exoplanets/README.md) |
+
+## Solar cells
 
 2,322 measurements in the [Perovskite Database](https://www.perovskitedatabase.com/) report numbers that cannot all be right. Each one comes with a certificate: a short piece of integer arithmetic that anyone can recheck, and that Lean has checked.
 

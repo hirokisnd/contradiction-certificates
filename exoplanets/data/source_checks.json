@@ -1,0 +1,21 @@
+{
+ "how_checked": "Paper pages were read by an automated reader on 2026-12-24 (arXiv versions unless noted).",
+ "settled": [
+  {"paper": "Fulton & Petigura 2018", "where": "paper", "note": "Density column is headed g/cc on arXiv (1805.01453) and in the journal, but the values are in solar units: K00001 has M 0.99, R 1.04 and density 0.87; 0.99/1.04^3 = 0.88 solar = 1.24 g/cc."},
+  {"paper": "Hébrard et al. 2014", "where": "paper", "note": "Densities 1.448, 1.170, 1.704 printed as g/cc; they fit solar units."},
+  {"paper": "Tey et al. 2023", "where": "paper", "note": "Density 2.985 printed as g/cc; it fits solar units."},
+  {"paper": "Serrano et al. 2022", "where": "paper", "note": "Density 1.387 printed in solar units in Table 1; the text gives 1.379 g/cc. The archive converted the table value."},
+  {"paper": "Luque et al. 2022", "where": "paper", "note": "Density 1.62 g/cc printed; mass and radius give about 15, ten times more."},
+  {"paper": "Garai et al. 2023", "where": "paper", "note": "The printed axes a do not fit the printed periods and stellar mass."},
+  {"paper": "Palle et al. 2019", "where": "paper", "note": "The printed axes a and a/R* of planets c, d and e do not fit the periods and stellar mass."},
+  {"paper": "Osborn et al. 2022", "where": "paper", "note": "The printed axes a do not fit the periods and stellar mass (arXiv v1)."},
+  {"paper": "Dransfield et al. 2022", "where": "paper", "note": "The printed axis of planet b does not fit its period and the stellar mass."},
+  {"paper": "Carleo et al. 2026", "where": "paper", "note": "Printed a/R* 8.848 does not fit a = 0.02539 au and R* = 0.92 (about 5.9)."},
+  {"paper": "Crouzet et al. 2017", "where": "paper", "note": "The paper prints two stellar densities, 1.0 and 0.29 g/cc; the axis follows from the first and the mass from the second."},
+  {"paper": "Snellen et al. 2009", "where": "paper", "note": "Printed a = 0.0308 au does not fit the period and stellar mass (about 0.041)."},
+  {"paper": "Soto et al. 2018", "where": "paper", "note": "Printed densities do not fit the printed masses and radii."},
+  {"paper": "Mayo et al. 2019", "where": "earlier version of the paper", "note": "arXiv v1 prints a = 0.4669 au, as in the archive; the current arXiv version prints 0.3548, which is consistent."},
+  {"paper": "Dawson et al. 2014", "where": "archive (likely)", "note": "Listed stellar density 13.34 equals 9.47 solar, which the paper gives as the density inferred for a circular orbit. The paper's stellar density is 0.25 to 0.49 solar."}
+ ],
+ "read_but_not_settled": ["Oddo et al. 2023", "Hedges et al. 2021", "Beard et al. 2022", "Livingston et al. 2018", "Livingston et al. 2019", "Castro-González et al. 2022", "Vines et al. 2019"]
+}

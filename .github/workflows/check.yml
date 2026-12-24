@@ -7,5 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/verify.py data/certificates.jsonl
       - run: python3 scripts/make_lean.py && git diff --exit-code Contradiction/Data.lean
+      - run: python3 exoplanets/scripts/verify.py exoplanets/data/certificates.jsonl
+      - run: python3 exoplanets/scripts/make_lean.py && git diff --exit-code Contradiction/Exoplanets.lean
       - uses: leanprover/lean-action@v1
       - run: lake env lean Audit.lean
