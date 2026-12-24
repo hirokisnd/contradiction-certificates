@@ -2,14 +2,14 @@
 
 185 certificates, from 39 papers, that values listed together in the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/) cannot all be right. Each has been checked by Lean.
 
-日本語: NASA の系外惑星データで、同じ論文の値どうしが両立しえないものを 185 件証明しました。最大の発見は、1論文の恒星密度(838星)が「g/cm³」と書かれながら実際は太陽単位の値だったことです。
+日本語: NASA の系外惑星データで、同じ論文の値どうしが両立しえないものを 185 件証明しました。最大の発見は、1論文の恒星密度(837星)が「g/cm³」と書かれながら実際は太陽単位の値だったことです。
 
-## Main finding: 838 stellar densities appear to be in the wrong unit
+## Main finding: 837 stellar densities appear to be in the wrong unit
 
 Fulton & Petigura 2018 heads its density column "g/cc". The numbers are in solar units, so read as g/cm³ they are too low by a factor of 1.41. The archive copied the label.
 
-- **Affected:** 838 stars in the `ps` table. The composite table `pscomppars` uses these densities for 1,046 planets (query of 2026-12-24).
-- **Evidence:** listed density divided by mass/radius³ has a median of 0.716 for this paper, close to 1/1.41 = 0.709. Other large sources give about 1.00 (`data/density_ratio_by_paper.csv`).
+- **Affected:** 837 stars in the `ps` table. The composite table `pscomppars` uses these densities for 1,046 planets (query of 2026-12-24).
+- **Evidence:** listed density divided by mass/radius³ has a median of 0.717 for this paper, close to 1/1.41 = 0.709. Other large sources give about 1.00 (`data/density_ratio_by_paper.csv`).
 - **Proved:** for 45 of the stars (79 certificates) the listed values are impossible even at 3 sigma. For the rest the unit error is inferred, not proved.
 - **Check by hand:** the paper's first star has mass 0.99, radius 1.04 and density 0.87. 0.99/1.04³ = 0.88 in solar units, or 1.24 g/cm³.
 
