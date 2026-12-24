@@ -1,0 +1,16 @@
+{
+ "how_chosen": "Not a random sample: open-access papers, mostly with a mismatch above 10%, plus a few chosen because a cause was suggested. Do not read error rates from it. Pages were read by an automated reader on 2026-12-24.",
+ "resolved": [
+  {"doi": "10.3390/nano8060416", "fault": "database", "paper": "Jsc 14.22, Voc 0.84, FF 0.56, PCE 6.66", "note": "Voc and Jsc columns exchanged; the suggested cause was right."},
+  {"doi": "10.1039/c5ra27620a", "fault": "database", "paper": "Jsc 17.2/21.1/21.6/21.0/20.2, Voc 0.80/0.85/0.86/0.85/0.81", "note": "Voc and Jsc columns exchanged in all five devices; the suggested cause was right."},
+  {"doi": "10.3390/coatings8090314", "fault": "database", "paper": "2000 rpm: PCE 8.81; 3000 rpm: PCE 13.52", "note": "PCE of two devices exchanged; the suggested cause was right."},
+  {"doi": "10.3390/molecules24193466", "fault": "database", "paper": "light 88.35 mW/cm2", "note": "Database says 100. The eight records alone give 88.13 to 88.59; the suggested cause was right."},
+  {"doi": "10.1038/ncomms3761", "fault": "database", "paper": "best PCE 9.8 (inverted) and 11.8 (regular)", "note": "Jsc was copied into PCE (15.8 and 17.8). Recomputed 9.80 and 11.98."},
+  {"doi": "10.1038/srep29567", "fault": "database", "paper": "mean Voc 0.88, Jsc 22.28, FF 0.63, PCE 12.51; highest PCE 14.4", "note": "Mean values were combined with the highest PCE in one record."},
+  {"doi": "10.3390/nano6100183", "fault": "paper", "paper": "Voc 0.60, Jsc 17.3, FF 44.0, PCE 5.68", "note": "The paper prints the same contradictory numbers. 0.60 x 17.3 x 0.440 = 4.57."},
+  {"doi": "10.1039/c7ra11286f", "fault": "paper", "paper": "Voc 0.88, Jsc 18.1, FF 60.6, PCE 8.4 +- 1.6", "note": "The paper's table puts an average PCE beside the other values."},
+  {"doi": "10.1039/c7ra01303e", "fault": "paper", "paper": "Voc 0.89, Jsc 21.80, FF 0.64, PCE 12.85, light 100", "note": "The paper prints the same contradictory numbers. The suggested cause (light near 96) is not what the paper states."}
+ ],
+ "read_but_numbers_not_on_page": ["10.3390/ma11112106", "10.3390/cryst9030151", "10.1038/srep37378", "10.1038/ncomms8348", "10.1039/c7ra06365b", "10.1039/c6ra17197d"],
+ "page_not_readable": ["10.1038/s41598-017-13855-6", "10.1038/s41467-019-08980-x"]
+}

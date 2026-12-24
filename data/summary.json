@@ -1,0 +1,13 @@
+{
+ "records": 42443,
+ "checked": 33447,
+ "contradictions": 2322,
+ "rounding_only": 3719,
+ "skipped_missing": 36931,
+ "skipped_average": 14214,
+ "skipped_module": 279,
+ "skipped_no_light": 15,
+ "abs02_fail": 3204,
+ "abs02_fail_but_not_contradiction": 1211,
+ "contradiction_but_abs02_pass": 329
+}
